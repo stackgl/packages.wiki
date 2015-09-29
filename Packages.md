@@ -33,6 +33,7 @@
 * hughsk/gl-texture2d-display
 * stackgl/gl-texture2d-read-float
 * mattdesl/gl-texture2d-pixels
+* stackgl/gl-texture2d-pip
 * mattdesl/webgl-context
 * hughsk/gl-context
 * hughsk/gl-fbo-matching
@@ -192,6 +193,7 @@
 * mattdesl/ray-sphere-intersection
 * mattdesl/ray-plane-intersection
 * substack/ray-triangle-intersection
+* stackgl/ray-aabb-intersection
 
 ## Text Rendering
 
