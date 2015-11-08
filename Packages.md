@@ -50,20 +50,26 @@
 * stackgl/glslify-loader
 * stackgl/glslify-promise
 * mattdesl/three-glslify
+* stackgl/glslify-bundle
+* stackgl/glslify-deps
+* stackgl/glslify-resolve-remote
+* stackgl/glslify-client
 
 ## Tools/Development
 
 * stackgl/glslify
+* stackgl/headless-gl
 * hughsk/glslify-live
 * hughsk/glslify-optimize
-* stackgl/glslify-api
 * maxogden/wzrd
 * mattdesl/budo
+* hughsk/installify
 * Jam3/hihat
 * hughsk/glsl-testify
 * Jam3/gl-shader-output
 * hughsk/glsl-editor
 * stackgl/stackgl-generator
+* stackgl/gl-api
 
 ## Camera Controls
 
@@ -108,6 +114,10 @@
 
 * scijs/get-pixels
 * scijs/save-pixels
+* mattdesl/shadertoy-export
+* mattdesl/google-panorama-equirectangular
+* mattdesl/svg-mesh-3d
+* hughsk/soundcloud-badge
 * mikolalysenko/ndpack-image
 * hughsk/font-atlas
 * hughsk/gl-gif
@@ -125,6 +135,9 @@
 * thibauts/serialize-wavefront-obj
 * thibauts/parse-wavefront-obj
 * thibauts/parse-cube-lut
+* hughsk/png-chunk-text
+* hughsk/png-chunks-encode
+* hughsk/png-chunks-extract
 
 ## Geometry
 
@@ -298,3 +311,5 @@
 * stackgl/glsl-token-assignments
 * stackgl/glsl-token-properties
 * stackgl/glsl-token-string
+* stackgl/gl-conformance
+* stackgl/stackgl-readme-css
