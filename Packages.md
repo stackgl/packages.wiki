@@ -150,14 +150,20 @@
 * mikkoh/geo-piecering
 * mikkoh/geo-chevron
 * mikkoh/geo-asterisk
+* Jam3/heightmap-contours
+* Jam3/mesh-heightmap-contours
 * mikolalysenko/normals
+* mikolalysenko/surface-nets
 * mikolalysenko/isosurface
+* mikolalysenko/refine-mesh
+* mikolalysenko/cdt2d
 * mikolalysenko/simplicial-complex
 * mikolalysenko/svg-3d-simplicial-complex
 * mikolalysenko/greedy-mesher
 * mikolalysenko/voxelize
 * mikolalysenko/convex-hull
 * mikolalysenko/affine-hull
+* mikolalysenko/triangulate-polyline
 * mikolalysenko/orthogami
 * mikolalysenko/plane-to-polygon
 * mikolalysenko/find-basis-3d
@@ -282,7 +288,11 @@
 * gl-vis/gl-surface3d
 * gl-vis/gl-line3d
 * gl-vis/gl-scatter3d
-* mikolalysenko/gl-scatter2d
+* gl-vis/gl-plot2d
+* gl-vis/gl-heatmap2d
+* gl-vis/gl-contour2d
+* gl-vis/gl-scatter2d
+* gl-vis/gl-scatter2d-fancy
 * gl-vis/gl-axes3d
 
 ## Utilities
