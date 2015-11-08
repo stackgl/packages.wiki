@@ -290,7 +290,6 @@
 * gl-vis/gl-scatter3d
 * gl-vis/gl-plot2d
 * gl-vis/gl-heatmap2d
-* gl-vis/gl-contour2d
 * gl-vis/gl-scatter2d
 * gl-vis/gl-scatter2d-fancy
 * gl-vis/gl-axes3d
