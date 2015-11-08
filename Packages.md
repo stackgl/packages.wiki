@@ -283,10 +283,18 @@
 
 ## Internals
 
-* stackgl/glsl-parser
-* stackgl/glsl-tokenizer
-* stackgl/glsl-deparser
-* stackgl/glsl-extract
 * hughsk/glsl-resolve
 * mattdesl/gl-shader-extract
 * mattdesl/glsl-extract-reflect
+* stackgl/glsl-parser
+* stackgl/glsl-tokenizer
+* stackgl/glsl-token-macros
+* stackgl/glsl-token-functions
+* stackgl/glsl-token-extension-dedupe
+* stackgl/glsl-token-depth
+* stackgl/glsl-token-defines
+* stackgl/glsl-token-descope
+* stackgl/glsl-token-scope
+* stackgl/glsl-token-assignments
+* stackgl/glsl-token-properties
+* stackgl/glsl-token-string
