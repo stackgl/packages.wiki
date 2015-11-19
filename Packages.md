@@ -88,6 +88,7 @@
 * Jam3/camera-picking-ray
 * Jam3/camera-unproject
 * Jam3/camera-project
+* Jam3/camera-spin
 
 ## Interaction
 
