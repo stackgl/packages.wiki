@@ -119,6 +119,7 @@
 * mattdesl/google-panorama-equirectangular
 * mattdesl/svg-mesh-3d
 * hughsk/soundcloud-badge
+* stackgl/gl-audio-analyser
 * mikolalysenko/ndpack-image
 * hughsk/font-atlas
 * hughsk/gl-gif
