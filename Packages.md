@@ -169,6 +169,8 @@
 * mikolalysenko/orthogami
 * mikolalysenko/plane-to-polygon
 * mikolalysenko/find-basis-3d
+* mikolalysenko/mesh-mean-curvature
+* mikolalysenko/mesh-laplacian
 * mikolalysenko/box-frustum
 * mikolalysenko/delaunay-triangulate
 * mikolalysenko/voronoi-diagram
