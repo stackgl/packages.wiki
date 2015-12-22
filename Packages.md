@@ -102,6 +102,7 @@
 * Jam3/touches
 * hughsk/scroll-speed
 * chrisdickinson/vkey
+* wwwtyro/trackball-controller
 
 ## Test Assets
 
