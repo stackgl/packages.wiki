@@ -282,6 +282,8 @@
 * Jam3/glsl-hsl2rgb
 * Jam3/glsl-blend-overlay
 * mattdesl/glsl-blend-soft-light
+* msfeldstein/glsl-map
+* msfeldstein/glsl-edge-detection
 
 ## Shader Transforms
 
