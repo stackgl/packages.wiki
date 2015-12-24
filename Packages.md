@@ -70,6 +70,7 @@
 * hughsk/glsl-editor
 * stackgl/stackgl-generator
 * stackgl/gl-api
+* wwwtyro/stackgl-shader-experiment
 
 ## Camera Controls
 
