@@ -192,6 +192,8 @@
 * Jam3/quad-indices
 * mattdesl/triangle-incenter
 * mattdesl/triangle-centroid
+* wwwtyro/geo-identify-position-format
+* wwwtyro/geo-convert-position-format
 
 ## Math
 
