@@ -112,6 +112,7 @@
 * mikolalysenko/teapot
 * hughsk/stanford-dragon
 * stackgl/snowden
+* wwwtyro/gl-cubemap-placeholder
 
 ## Asset Handling
 
