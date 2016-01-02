@@ -144,6 +144,7 @@
 * hughsk/png-chunk-text
 * hughsk/png-chunks-encode
 * hughsk/png-chunks-extract
+* wwwtyro/gl-render-cubemap
 
 ## Geometry
 
