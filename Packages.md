@@ -16,6 +16,7 @@
 * stackgl/gl-buffer
 * stackgl/gl-texture2d
 * stackgl/gl-shader
+* wwwtyro/gl-texture-cube
 
 ## Quickstarts
 
