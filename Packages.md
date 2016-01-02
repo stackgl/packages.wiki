@@ -196,7 +196,6 @@
 * wwwtyro/geo-identify-position-format
 * wwwtyro/geo-convert-position-format
 * wwwtyro/geo-3d-transform-mat4
-* wwwtyro/geo-disjoint-skybox
 
 ## Math
 
