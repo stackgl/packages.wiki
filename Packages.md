@@ -292,6 +292,7 @@
 * mattdesl/glsl-blend-soft-light
 * msfeldstein/glsl-map
 * msfeldstein/glsl-edge-detection
+* wwwtyro/glsl-atmosphere
 
 ## Shader Transforms
 
