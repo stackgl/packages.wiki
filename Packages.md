@@ -199,6 +199,7 @@
 * wwwtyro/geo-convert-position-format
 * wwwtyro/geo-3d-transform-mat4
 * wwwtyro/gl-skybox
+* wwwtyro/geo-ambient-occlusion
 
 ## Math
 
