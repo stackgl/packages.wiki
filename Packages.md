@@ -185,6 +185,7 @@
 * hughsk/mesh-combine
 * hughsk/unindex-mesh
 * hughsk/from-3d-to-2d
+* freeman-lab/extrude
 * thibauts/merge-vertices
 * thibauts/merge-meshes
 * thibauts/remove-degenerate-cells
