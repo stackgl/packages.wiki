@@ -201,6 +201,7 @@
 * wwwtyro/geo-3d-transform-mat4
 * wwwtyro/gl-skybox
 * wwwtyro/geo-ambient-occlusion
+* wwwtyro/geo-center
 
 ## Math
 
