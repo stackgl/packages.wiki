@@ -145,6 +145,7 @@
 * hughsk/png-chunks-encode
 * hughsk/png-chunks-extract
 * wwwtyro/gl-render-cubemap
+* oparisy/parse-pc2
 
 ## Geometry
 
