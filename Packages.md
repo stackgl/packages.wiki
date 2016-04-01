@@ -50,6 +50,7 @@
 
 * stackgl/glslify-loader
 * stackgl/glslify-promise
+* vorg/glslify-sync
 * mattdesl/three-glslify
 * stackgl/glslify-bundle
 * stackgl/glslify-deps
@@ -203,6 +204,13 @@
 * wwwtyro/gl-skybox
 * wwwtyro/geo-ambient-occlusion
 * wwwtyro/geo-center
+* vorg/primitive-cube
+* vorg/primitive-box
+* vorg/primitive-plane
+* vorg/geom-edges
+* vorg/geom-triangulate
+* glo-js/primitive-sphere
+* glo-js/primitive-quad
 
 ## Math
 
