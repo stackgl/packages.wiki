@@ -207,6 +207,7 @@
 * vorg/primitive-cube
 * vorg/primitive-box
 * vorg/primitive-plane
+* vorg/primitive-capsule
 * vorg/geom-edges
 * vorg/geom-triangulate
 * glo-js/primitive-sphere
