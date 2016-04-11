@@ -332,6 +332,7 @@
 * hughsk/canvas-pixels
 * mattdesl/raf-loop
 * mattdesl/canvas-loop
+* Erkaman/rotate-vector-about-axis 
 
 ## Internals
 
