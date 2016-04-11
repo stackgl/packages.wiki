@@ -92,6 +92,7 @@
 * Jam3/camera-unproject
 * Jam3/camera-project
 * Jam3/camera-spin
+* Erkaman/gl-movable-camera
 
 ## Interaction
 
