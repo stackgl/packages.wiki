@@ -308,6 +308,7 @@
 * msfeldstein/glsl-map
 * msfeldstein/glsl-edge-detection
 * wwwtyro/glsl-atmosphere
+* Erkaman/glsl-godrays
 
 ## Shader Transforms
 
