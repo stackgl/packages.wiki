@@ -248,6 +248,10 @@
 * mikolalysenko/vectorize-text
 * mattdesl/gl-sprite-text
 
+## GUI
+
+* Erkaman/pnp-gui
+
 ## Shader Components
 
 * stackgl/glsl-specular-beckmann
