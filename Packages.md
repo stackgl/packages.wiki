@@ -313,6 +313,7 @@
 * msfeldstein/glsl-edge-detection
 * wwwtyro/glsl-atmosphere
 * Erkaman/glsl-godrays
+* Erkaman/glsl-cos-palette
 
 ## Shader Transforms
 
