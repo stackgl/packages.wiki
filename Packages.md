@@ -314,6 +314,7 @@
 * wwwtyro/glsl-atmosphere
 * Erkaman/glsl-godrays
 * Erkaman/glsl-cos-palette
+* Erkaman/glsl-gradient-palette
 
 ## Shader Transforms
 
