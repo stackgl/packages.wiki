@@ -288,6 +288,7 @@
 * stackgl/glsl-aastep
 * hughsk/glsl-dither
 * hughsk/glsl-noise
+* Erkaman/glsl-worley
 * mattdesl/glsl-random
 * hughsk/glsl-fog
 * mattdesl/glsl-fxaa
