@@ -343,6 +343,7 @@
 * mattdesl/canvas-loop
 * Erkaman/rotate-vector-about-axis 
 * Erkaman/gl-quads-to-tris
+* Erkaman/gl-catmull-clark
 
 ## Internals
 
