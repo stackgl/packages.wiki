@@ -342,6 +342,7 @@
 * mattdesl/raf-loop
 * mattdesl/canvas-loop
 * Erkaman/rotate-vector-about-axis 
+* Erkaman/gl-quads-to-tris
 
 ## Internals
 
