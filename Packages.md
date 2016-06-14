@@ -73,6 +73,7 @@
 * stackgl/stackgl-generator
 * stackgl/gl-api
 * wwwtyro/stackgl-shader-experiment
+* vorg/webgl-debug
 
 ## Camera Controls
 
