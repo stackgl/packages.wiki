@@ -214,6 +214,7 @@
 * vorg/geom-triangulate
 * glo-js/primitive-sphere
 * glo-js/primitive-quad
+* ataber/primitive-cylinder
 * Erkaman/gl-skydome-sun
 
 ## Math
