@@ -215,6 +215,7 @@
 * glo-js/primitive-sphere
 * glo-js/primitive-quad
 * ataber/primitive-cylinder
+* ataber/mesh-simplify
 * Erkaman/gl-skydome-sun
 
 ## Math
