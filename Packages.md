@@ -319,6 +319,7 @@
 * Erkaman/glsl-godrays
 * Erkaman/glsl-cos-palette
 * Erkaman/glsl-gradient-palette
+* TyLindberg/glsl-vignette
 
 ## Shader Transforms
 
