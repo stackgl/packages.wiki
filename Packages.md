@@ -330,7 +330,6 @@
 * realazthat/glsl-quad
 * realazthat/glsl-gaussian
 * realazthat/glsl-zoom
-* cabbibo/glsl-curl-noise
 * substack/screen-projected-lines
 * rreusser/glsl-fft
 * rreusser/glsl-rfft
