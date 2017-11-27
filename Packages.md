@@ -94,6 +94,7 @@
 * Jam3/camera-project
 * Jam3/camera-spin
 * Erkaman/gl-movable-camera
+* stultiloquence/birds-eye-camera
 
 ## Interaction
 
@@ -217,6 +218,7 @@
 * ataber/primitive-cylinder
 * ataber/mesh-simplify
 * Erkaman/gl-skydome-sun
+* gregtatum/quads
 
 ## Math
 
@@ -321,6 +323,17 @@
 * Erkaman/glsl-cos-palette
 * Erkaman/glsl-gradient-palette
 * TyLindberg/glsl-vignette
+* rreusser/glsl-solid-wireframe
+* rreusser/glsl-domain-coloring
+* realazthat/glsl-sat
+* realazthat/glsl-numerify
+* realazthat/glsl-quad
+* realazthat/glsl-gaussian
+* realazthat/glsl-zoom
+* cabbibo/glsl-curl-noise
+* substack/screen-projected-lines
+* rreusser/glsl-fft
+* rreusser/glsl-rfft
 
 ## Shader Transforms
 
