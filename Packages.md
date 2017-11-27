@@ -291,6 +291,7 @@
 * stackgl/glsl-aastep
 * hughsk/glsl-dither
 * hughsk/glsl-noise
+* maxbittker/glsl-fractal-brownian-noise
 * Erkaman/glsl-worley
 * mattdesl/glsl-random
 * hughsk/glsl-fog
