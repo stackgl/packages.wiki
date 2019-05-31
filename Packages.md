@@ -343,6 +343,7 @@
 * dmnsgn/glsl-constants
 * dmnsgn/glsl-conditionals
 * riccardoscalco/glsl-tiling
+* riccardoscalco/glsl-gcd
 
 ## Shader Transforms
 
