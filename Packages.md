@@ -344,6 +344,7 @@
 * dmnsgn/glsl-conditionals
 * riccardoscalco/glsl-tiling
 * riccardoscalco/glsl-gcd
+* riccardoscalco/glsl-rectangular-function
 
 ## Shader Transforms
 
