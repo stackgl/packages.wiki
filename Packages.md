@@ -342,6 +342,7 @@
 * dmnsgn/glsl-rotate
 * dmnsgn/glsl-constants
 * dmnsgn/glsl-conditionals
+* riccardoscalco/glsl-tiling
 
 ## Shader Transforms
 
