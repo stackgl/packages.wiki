@@ -310,6 +310,7 @@
 * hughsk/glsl-square-frame
 * mattdesl/glsl-cornell-box
 * mikolalysenko/glsl-read-float
+* ihmeuw/glsl-rgba-to-float
 * stackgl/glsl-smooth-min
 * mattdesl/glsl-film-grain
 * stackgl/glsl-hash-blur
