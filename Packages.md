@@ -251,6 +251,7 @@
 * mattdesl/ray-plane-intersection
 * substack/ray-triangle-intersection
 * stackgl/ray-aabb-intersection
+* kevzettler/gl-swept-sphere-triangle
 
 ## Text Rendering
 
