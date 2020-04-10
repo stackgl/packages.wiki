@@ -11,6 +11,7 @@
 
 ## Core
 
+* mikolalysenko/regl
 * stackgl/gl-fbo
 * stackgl/gl-vao
 * stackgl/gl-buffer
