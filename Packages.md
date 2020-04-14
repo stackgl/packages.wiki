@@ -227,7 +227,7 @@
 * dmnsgn/path-tangents
 
 ## Animation
-
+* chinedufn/skeletal-animation-system
 
 
 ## Math
