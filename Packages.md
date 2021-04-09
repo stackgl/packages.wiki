@@ -352,6 +352,7 @@
 * riccardoscalco/glsl-tiling
 * riccardoscalco/glsl-gcd
 * riccardoscalco/glsl-rectangular-function
+* illus0r/glsl-polar-decart
 
 ## Shader Transforms
 
