@@ -215,6 +215,7 @@
 * vorg/geom-edges
 * vorg/geom-triangulate
 * dmnsgn/primitive-ellipsoid
+* dmnsgn/primitive-octasphere
 * glo-js/primitive-torus
 * glo-js/primitive-sphere
 * glo-js/primitive-quad
